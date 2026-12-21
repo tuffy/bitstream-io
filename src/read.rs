@@ -515,7 +515,7 @@ pub trait BitRead {
     /// Reads the given constant value from the stream with the
     /// given number of bits.
     ///
-    /// Due to current limitations of constant paramters,
+    /// Due to current limitations of constant parameters,
     /// this is limited to `u32` values.
     ///
     /// If the constant read from the stream doesn't match the expected
