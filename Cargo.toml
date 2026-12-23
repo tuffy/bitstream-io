@@ -6,7 +6,6 @@ version = "4.10.0"
 authors = ["Brian Langenberger <bjl@usa.net>"]
 license = "MIT/Apache-2.0"
 documentation = "https://docs.rs/bitstream-io/"
-homepage = "https://github.com/tuffy/bitstream-io"
 repository = "https://github.com/tuffy/bitstream-io"
 edition = "2018"
 rust-version = "1.83"
