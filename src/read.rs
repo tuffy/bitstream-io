@@ -1525,6 +1525,19 @@ pub trait BitSeek {
     /// # Errors
     ///
     /// Passes along any I/O error from the underlying stream.
+    ///
+    /// # Example
+    /// ```
+    /// use std::io::{Read, Cursor, SeekFrom};
+    /// use bitstream_io::{BigEndian, BitReader, BitRead, BitSeek};
+    /// let data = [0b000_11111, 0b111_00000];
+    /// let mut reader = BitReader::endian(Cursor::new(&data), BigEndian);
+    ///
+    /// let pos = reader.seek(SeekFrom::Start(3)).unwrap();
+    /// assert_eq!(pos, 3);
+    /// assert_eq!(pos, reader.stream_position().unwrap());
+    /// assert_eq!(reader.read::<8, u8>().unwrap(), 0b11111_111);
+    /// ```
     fn seek(&mut self, from: io::SeekFrom) -> io::Result<u64>;
 
     /// Returns position in stream, in bits
