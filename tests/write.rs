@@ -251,82 +251,82 @@ fn test_writer_edge_cases_be() {
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(8, core::i8::MAX)
+            .write_signed_var(8, i8::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i8::MAX.to_be_bytes());
+    assert_eq!(bytes, i8::MAX.to_be_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(8, core::i8::MIN)
+            .write_signed_var(8, i8::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i8::MIN.to_be_bytes());
+    assert_eq!(bytes, i8::MIN.to_be_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(16, core::i16::MAX)
+            .write_signed_var(16, i16::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i16::MAX.to_be_bytes());
+    assert_eq!(bytes, i16::MAX.to_be_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(16, core::i16::MIN)
+            .write_signed_var(16, i16::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i16::MIN.to_be_bytes());
+    assert_eq!(bytes, i16::MIN.to_be_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(32, core::i32::MAX)
+            .write_signed_var(32, i32::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i32::MAX.to_be_bytes());
+    assert_eq!(bytes, i32::MAX.to_be_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(32, core::i32::MIN)
+            .write_signed_var(32, i32::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i32::MIN.to_be_bytes());
+    assert_eq!(bytes, i32::MIN.to_be_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(64, core::i64::MAX)
+            .write_signed_var(64, i64::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i64::MAX.to_be_bytes());
+    assert_eq!(bytes, i64::MAX.to_be_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(64, core::i64::MIN)
+            .write_signed_var(64, i64::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i64::MIN.to_be_bytes());
+    assert_eq!(bytes, i64::MIN.to_be_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(128, core::i128::MAX)
+            .write_signed_var(128, i128::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i128::MAX.to_be_bytes());
+    assert_eq!(bytes, i128::MAX.to_be_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, BigEndian)
-            .write_signed_var(128, core::i128::MIN)
+            .write_signed_var(128, i128::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i128::MIN.to_be_bytes());
+    assert_eq!(bytes, i128::MIN.to_be_bytes());
 }
 
 #[test]
@@ -618,82 +618,82 @@ fn test_writer_edge_cases_le() {
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(8, core::i8::MAX)
+            .write_signed_var(8, i8::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i8::MAX.to_le_bytes());
+    assert_eq!(bytes, i8::MAX.to_le_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(8, core::i8::MIN)
+            .write_signed_var(8, i8::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i8::MIN.to_le_bytes());
+    assert_eq!(bytes, i8::MIN.to_le_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(16, core::i16::MAX)
+            .write_signed_var(16, i16::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i16::MAX.to_le_bytes());
+    assert_eq!(bytes, i16::MAX.to_le_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(16, core::i16::MIN)
+            .write_signed_var(16, i16::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i16::MIN.to_le_bytes());
+    assert_eq!(bytes, i16::MIN.to_le_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(32, core::i32::MAX)
+            .write_signed_var(32, i32::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i32::MAX.to_le_bytes());
+    assert_eq!(bytes, i32::MAX.to_le_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(32, core::i32::MIN)
+            .write_signed_var(32, i32::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i32::MIN.to_le_bytes());
+    assert_eq!(bytes, i32::MIN.to_le_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(64, core::i64::MAX)
+            .write_signed_var(64, i64::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i64::MAX.to_le_bytes());
+    assert_eq!(bytes, i64::MAX.to_le_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(64, core::i64::MIN)
+            .write_signed_var(64, i64::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i64::MIN.to_le_bytes());
+    assert_eq!(bytes, i64::MIN.to_le_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(128, core::i128::MAX)
+            .write_signed_var(128, i128::MAX)
             .unwrap();
     }
-    assert_eq!(bytes, core::i128::MAX.to_le_bytes());
+    assert_eq!(bytes, i128::MAX.to_le_bytes());
 
     let mut bytes = Vec::new();
     {
         BitWriter::endian(&mut bytes, LittleEndian)
-            .write_signed_var(128, core::i128::MIN)
+            .write_signed_var(128, i128::MIN)
             .unwrap();
     }
-    assert_eq!(bytes, core::i128::MIN.to_le_bytes());
+    assert_eq!(bytes, i128::MIN.to_le_bytes());
 }
 
 #[test]
