@@ -167,7 +167,7 @@ pub mod huffman;
 pub mod read;
 pub mod write;
 pub use read::{
-    BitRead, BitRead2, BitReader, ByteRead, ByteReader, FromBitStream, FromBitStreamUsing,
+    BitRead, BitRead2, BitReader, BitSeek, ByteRead, ByteReader, FromBitStream, FromBitStreamUsing,
     FromBitStreamWith, FromByteStream, FromByteStreamUsing, FromByteStreamWith,
 };
 #[cfg(feature = "alloc")]

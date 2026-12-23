@@ -1516,6 +1516,41 @@ impl<R: BitRead> BitRead2 for R {
     }
 }
 
+/// A trait for seeking to a position in a stream by bit location
+///
+/// Analagous to `io::Seek`
+pub trait BitSeek {
+    /// Given a position in bits, seeks to that location
+    ///
+    /// # Errors
+    ///
+    /// Passes along any I/O error from the underlying stream.
+    fn seek(&mut self, from: io::SeekFrom) -> io::Result<u64>;
+
+    /// Returns position in stream, in bits
+    ///
+    /// # Errors
+    ///
+    /// Passes along any I/O error from the underlying stream.
+    fn stream_position(&mut self) -> io::Result<u64>;
+}
+
+impl<R, E> BitSeek for BitReader<R, E>
+where
+    E: Endianness,
+    R: io::Read + io::Seek,
+{
+    #[inline]
+    fn seek(&mut self, from: io::SeekFrom) -> io::Result<u64> {
+        self.seek_bits(from)
+    }
+
+    #[inline]
+    fn stream_position(&mut self) -> io::Result<u64> {
+        self.position_in_bits()
+    }
+}
+
 /// For reading non-aligned bits from a stream of bytes in a given endianness.
 ///
 /// This will read exactly as many whole bytes needed to return
