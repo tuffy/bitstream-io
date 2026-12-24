@@ -1,3 +1,11 @@
+# 4.11.0
+
+- Add BitSeek trait
+
+# 4.10.0
+
+- Emergency dependency update
+
 # 4.9.0
 
 - Further extend VBR integer support
